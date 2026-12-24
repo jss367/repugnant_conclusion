@@ -45,6 +45,7 @@ button {
 
 
 .universe-container {
+  width: 100%;
   display: flex;
   justify-content: space-between;
 }
@@ -56,6 +57,7 @@ button {
 .rectangle-container {
   display: flex;
   flex-direction: column;
+  overflow-x: auto;
 }
 
 .rectangle {
